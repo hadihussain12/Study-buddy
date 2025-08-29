@@ -1,0 +1,51 @@
+what is the sun?:The Sun is the star at the center of the Solar System.
+what is climate change?:Climate change refers to long-term changes in temperature and weather patterns.
+what is evolution?:Evolution is the change in the characteristics of a species over generations.
+what is dna?:DNA is the molecule that contains genetic instructions for life.
+what is gravity?:Gravity is a force that pulls objects toward one another.
+what is energy?:Energy is the capacity to do work or produce change.
+what is electricity?:Electricity is the flow of electric charge through a conductor.
+what is the atmosphere?:The atmosphere is the layer of gases surrounding Earth.
+what is photosynthesis?:Photosynthesis is the process by which plants make food using sunlight.
+what is respiration?:Respiration is the process of breaking down food to release energy.
+what is a cell?:A cell is the basic unit of life in all living organisms.
+what is an atom?:An atom is the smallest unit of an element that retains its properties.
+what is a molecule?:A molecule is two or more atoms bonded together.
+what is the periodic table?:The periodic table is a chart of the chemical elements organized by properties.
+what is a chemical reaction?:A chemical reaction involves the transformation of substances into new substances.
+what is matter?:Matter is anything that has mass and takes up space.
+what is mass?:Mass is the amount of matter in an object.
+what is weight?:Weight is the force of gravity on an object.
+what is motion?:Motion is the change in position of an object over time.
+what is speed?:Speed is the rate at which an object moves.
+what is velocity?:Velocity is speed with a direction.
+what is acceleration?:Acceleration is the change in velocity over time.
+what is force?:Force is a push or pull on an object.
+what is friction?:Friction is the resistance to motion when two surfaces contact.
+what is inertia?:Inertia is the resistance of an object to a change in its motion.
+what is momentum?:Momentum is mass in motion.
+what is work in physics?:Work is force applied over a distance.
+what is power in physics?:Power is the rate at which work is done.
+what is potential energy?:Potential energy is stored energy due to position.
+what is kinetic energy?:Kinetic energy is the energy of motion.
+what is thermal energy?:Thermal energy is the internal energy of an object due to its temperature.
+what is heat?:Heat is the transfer of thermal energy.
+what is temperature?:Temperature is a measure of the average kinetic energy of particles.
+what is conduction?:Conduction is heat transfer through direct contact.
+what is convection?:Convection is heat transfer through a fluid (liquid or gas).
+what is radiation in science?:Radiation is the transfer of energy through electromagnetic waves.
+what is light?:Light is electromagnetic radiation visible to the human eye.
+what is reflection?:Reflection is the bouncing of light off a surface.
+what is refraction?:Refraction is the bending of light as it passes through materials.
+what is diffraction?:Diffraction is the bending of waves around obstacles.
+what is sound?:Sound is a vibration that travels through a medium as a wave.
+what is frequency?:Frequency is the number of waves that pass a point per second.
+what is amplitude?:Amplitude is the height of a wave from its rest position.
+what is wavelength?:Wavelength is the distance between two wave crests.
+what is the electromagnetic spectrum?:The electromagnetic spectrum is the range of all types of EM radiation.
+what is magnetism?:Magnetism is a force produced by moving electric charges.
+what is a magnetic field?:A magnetic field is a region where magnetic forces are felt.
+what is an electric circuit?:An electric circuit is a path through which electric current flows.
+what is voltage?:Voltage is the potential difference that causes current to flow.
+what is current?:Current is the flow of electric charge.
+what is resistance?:Resistance is the opposition to the flow of current.
